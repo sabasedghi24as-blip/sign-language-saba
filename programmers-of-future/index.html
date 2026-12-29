@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه معرفی من</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>🎀سلام! من صبا صدقی هستم🎀</h1>
+    <p>من یکی از اعضای گروه برنامه نویسان آینده هستم.👩‍💻🦻</p>
+
+    <nav class="navigation">
+        <a href="#about">درباره من</a>
+        <a href="#skills">مهارت های من</a>
+        <a href="#contact">ارتباط با من</a>
+    </nav>
+
+    <section class="card">
+        <h2>هدف من 💻</h2>
+        <p>می خوام طراحی سایت و برنامه نویسی را یاد بگیرم.</p>
+        <a href="#skills" class="my-button">مشاهده مهارتهای من</a>
+    </section>
+
+    <section class="card">
+        <h2>علاقه مندی های من</h2>
+        <p>من به یادگیری مهارتهای جدید و ساخت سایت علاقه دارم.</p>
+    </section>
+
+    <h2>هدف گروه ما</h2>
+    <p>می خواهیم در کنارهم یاد بگیریم و پروژه های واقعی بسازیم.</p>
+
+    <h2>سایت موردعلاقه من</h2>
+    <a href="https://www.wikipedia.org/">مشاهده ویکی پدیا</a><br>
+
+    <h2>تصویر برنامه نویسی من</h2>
+    <img src="imags/codeing.jpg.png" alt="تصویر برنامه نویسی" width="250">
+
+    <h2 id="skills">مهارتهایی که می خواهم یاد بگیرم</h2>
+    <ul>
+        <li>Html</li>
+        <li>Css</li>
+        <li>Javascript</li>
+        <li>WordPress</li>
+    </ul>
+
+    <h2>برنامه یادگیری من</h2>
+    <ol>
+        <li>یادگیری html</li>
+        <li>یادگیری css</li>
+        <li>تمرین طراحی سایت</li>
+    </ol>
+
+    <h2 id="contact">ارتباط با من📠</h2>
+    <p>خوشحال میشوم پیام شما را بخوانم👀</p>
+    <form id="contactForm">
+        <label for="name">نام شما:</label><br>
+        <input type="text" id="userName" name="name" placeholder="نامت را بنویس"><br><br>
+
+        <label for="email">📧ایمیل شما:</label><br>
+        <input type="email" id="userEmail" name="email" placeholder="ایمیل را اینجا بنویس"><br><br>
+
+        <label for="message">📜پیام شما:</label><br>
+        <textarea id="userMessage" name="message" rows="4" cols="30" placeholder="پیامت را اینجا بنویس" maxlength="200"></textarea><br><br>
+
+        <p id="messageCounter">تعداد کاراکترها: 200/0</p>
+        <button type="submit">ارسال پیام🖨</button>
+        <p id="formResult"></p>
+    </form>
+
+    <section class="card">
+        <h2> مهارتهای جدید من🌷</h2>
+        <p> من هرروز در حال یادگیری مهارت های جدید هستم.</p>
+        <ul>
+            <li> یادگیری Html</li>
+            <li>یادگیری Css</li>
+            <li>ساخت سایت های زیبا</li>
+        </ul>
+    </section>
+
+    <section class="gallery-section">
+        <h2>گالری برنامه نویسان آینده 💗</h2>
+        <p>قدم به قدم در مسیر یادگیری و ساخت سایت</p>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="imags/codeing.jpg.png" alt="محیط برنامه نویسی">
+                <h3>دنیای برنامه نویسی</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="imags/html.jpg" alt="آموزش Html">
+                <h3>یادگیری Html</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="imags/css.jpg" alt="آموزش Css">
+                <h3>طراحی با Css</h3>
+            </div>
+        </div>
+    </section>
+
+    <div class="button-container">
+        <button class="special-button" type="button">شروع یادگیری</button>
+        <button id="colorButton" type="button">تغییر رنگ پس زمینه</button>
+        <p id="message">هنوز روی دکمه کلیک نکردی!🌸</p>
+    </div>
+
+    <section class="gallery">
+        <h2>گالری پروژه های من 🖼</h2>
+        <div class="gallery-container">
+            <img src="imags/project1.jpg.jpg" alt="پروژه اول" onclick="showImage(this)">
+            <img src="imags/project2.jpg" alt="پروژه دوم" onclick="showImage(this)">
+            <img src="imags/project3.jpg" alt="پروژه سوم" onclick="showImage(this)">
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal" style="display: none;" onclick="closeOutside(event)">
+        <span class="close-modal" onclick="closeImage()">×</span>
+        <img id="largeImage" src="" alt="تصویر بزرگ‌ شده">
+    </div>
+
+    <section class="portfolio">
+        <h2>نمونه کارهای من 💻</h2>
+        <div class="project-card">
+            <h3>طراحی سایت شخصی</h3>
+            <p>اولین پروژه طراحی سایت من با html و css</p>
+            <button type="button" onclick="showProject()">مشاهده توضیحات پروژه</button>
+            <p id="projectDetails" hidden>در این پروژه با html ساختار صفحه را ایجاد کردم و با css ظاهر آن را طراحی کردم.</p>
+        </div>
+    </section>
+
+    <button id="backToTop">↑</button>
+
+    <script>
+        const button = document.querySelector(".special-button");
+        const message = document.querySelector("#message");
+        button.addEventListener("click", function () {
+            alert("آفرین! 🎉 تو اولین کد JavaScript خودت رو اجرا کردی! 💗");
+        });
+
+        const colorButton = document.querySelector("#colorButton");
+        const colors = ["#ffe0ed", "#dceeff", "#eadcff", "#dff7e5"];
+        let colorlndex = 0;
+        colorButton.addEventListener("click", function () {
+            document.body.style.backgroundColor = colors[colorlndex];
+            colorlndex++;
+            if (colorlndex === colors.length) {
+                colorlndex = 0;
+            }
+        });
+
+        function showProject() {
+            const details = document.querySelector("#projectDetails");
+            if (details.hidden === true) {
+                details.hidden = false;
+            } else {
+                details.hidden = true;
+            }
+        }
+
+        function showImage(image) {
+            const modal = document.querySelector("#imageModal");
+            const largeImage = document.querySelector("#largeImage");
+            largeImage.src = image.src;
+            modal.style.display = "flex";
+        }
+
+        function closeImage() {
+            const modal = document.querySelector("#imageModal");
+            modal.style.display = "none";
+        }
+
+        const contactForm = document.querySelector("#contactForm");
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.querySelector("#userName").value;
+            const email = document.querySelector("#userEmail").value;
+            const message = document.querySelector("#userMessage").value;
+            const result = document.querySelector("#formResult");
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (name.trim() === "" || email.trim() === "" || message.trim() === "") {
+                result.textContent = "لطفا تمام قسمت ها را پر کنید.";
+                result.className = "error-message";
+            } else if (!emailPattern.test(email.trim())) {
+                result.textContent = "لطفا یک ایمیل معتبر وارد کنید.";
+                result.className = "error-message";
+            } else {
+                result.textContent = "پیام شما با موفقیت ثبت شد!💗";
+                result.className = "success-message";
+            }
+        });
+
+        const messageInput = document.querySelector("#userMessage");
+        const messageCounter = document.querySelector("#messageCounter");
+        messageInput.addEventListener("input", function () {
+            const currentLength = messageInput.value.length;
+            messageCounter.textContent = "تعداد کاراکترها: " + currentLength + "/200";
+        });
+
+        const backToTop = document.querySelector("#backToTop");
+        backToTop.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+
+        console.log(document.documentElement.scrollTop, document.body.scrollTop);
+    </script>
+</body>
+
+</html>

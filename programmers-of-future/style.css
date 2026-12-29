@@ -1,0 +1,340 @@
+body{
+    background-color: #fff0f5;
+    color: #444444;
+    font-family: tahoma, arial, sans-serif;
+    direction:rtl ;
+    text-align: right;
+    margin: 30px;
+    line-height: 2;
+}
+
+h1{
+    color:  #d63384;
+    text-align: center;
+    font-size: 32px;
+}
+
+h2{
+    color: #ad4a79;
+    font-size: 24px;
+    border-bottom: 2px solid #f3a6c8;
+    border-bottom: 5px;
+}
+
+p{
+    font-size: 17px;
+}
+
+img{
+    width: 250px;
+    max-width:100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+a{
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #8e2458;
+    text-decoration: underline;
+}
+
+input,textarea{
+    width: 100%;
+    max-width: 350px;
+    padding: 10px;
+    border:1px solid #e8a0bf ;
+    border-radius: 8px;
+    font-family: tahoma, arial, sans-serif;
+    box-sizing:border-box ;
+}
+
+button{
+    background-color: #d63384;
+    color: white;
+    padding:12px 22px ;
+    border: none;
+    border-radius:10px ;
+    font-size: 16px;
+    cursor:pointer ;
+}
+
+button:hover{
+    background-color: #ad2166;
+}
+.card{
+    background-color:white ;
+    padding: 25px;
+    margin-bottom:25px ;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+.navigation{
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 20px auto;
+    box-shadow: 0 3px 10px #00000010;
+}
+.navigation a{
+    display:inline-block ;
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    transition: background-color 0.3s,color 0.3s;
+}
+.navigation a:hover{
+    background-color: #ffe0ed;
+    color: #ad2166;
+}
+html{
+    scroll-behavior: smooth;
+}
+.my-button{
+    display:inline-block ;
+    background-color: #d63384;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+.my-button:hover{
+    background-color: #ad2166;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px #d6338440;
+}
+.gallery-section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 16px;
+}
+.gallery-section h2 {
+    color: #d63384;
+    text-align: center;
+}
+.gallery-section p {
+    text-align: center;
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.gallery-item{
+    flex: 1 1 220px;
+    max-width: 280px;
+    padding: 12px;
+    background-color: #fff0f5;
+    border-radius: 12px;
+    text-align: center;
+    transition: trtransform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-item img{
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;   
+}
+.gallery-item h3 {
+    color: #ad2166;
+    font-size: 17px;
+}
+.gallery-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #00000015;
+}
+.button-container{
+    text-align: center;
+    margin: 30px 0;
+}
+.special-button {
+    background-color: #d63384;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-family: Tahoma, Arial, sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.special-button:hover {
+    background-color: #ad2166;
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px #d6338440;
+}
+.special-button:active {
+    transform: scale(0.96);
+}
+.portfolio {
+    margin: 40px 0;
+    padding: 20px;
+}
+.project-card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #00000015;
+    text-align: center;
+}
+.project-card h3 {
+    color: #d63384;
+    font-size: 22px;
+}
+.project-card p{
+    color: #555;
+    line-height: 2;
+}
+.project-card button{
+    background-color: #d6338440;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.project-card button:haver {
+    background-color: #ad2166;
+    transform: translateY(-3px);
+}
+.gallery{
+    margin: 40px 0;
+    text-align: center;
+}
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.gallery-container img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+.modal {
+    position: fixed;
+    inset: 0;
+    background-color: #000000dd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal img {
+    max-width: 80%;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.close-modal {
+  position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;  
+}
+@media screen and (max-width: 600px) {
+
+    
+    body {
+        margin: 12px;
+        font-size: 14px;
+    }
+
+   
+    h1 {
+        font-size: 25px;
+    }
+
+    
+    h2 {
+        font-size: 20px;
+    }
+
+    
+    .project-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 18px;
+    }
+
+   
+    .gallery-container img {
+        width: 100%;
+        height: 180px;
+    }
+
+    
+    button {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+}
+.error-message {
+    color: #d62828;
+    background-color: #ffe5e5;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+.success-message {
+    color: #16803c;
+    background-color: #e0ffe9;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: #e75496;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px #00000020;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #c93678;
+    transform: translateY(-5px);
+}

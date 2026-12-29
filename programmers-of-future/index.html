@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>صفحه معرفی من</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6750a4">
 </head>
 
 <body>
@@ -208,6 +210,17 @@
 
         console.log(document.documentElement.scrollTop, document.body.scrollTop);
     </script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("App is ready!"))
+      .catch(error => console.error("Service Worker Error:", error));
+  });
+}
+</script>
+
 </body>
 
 </html>

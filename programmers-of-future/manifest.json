@@ -1,0 +1,20 @@
+
+{
+  "name": "Sign Language Saba",
+  "short_name": "Sign Language Saba",
+  "description": "Learn Sign Language with Saba",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6750a4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
